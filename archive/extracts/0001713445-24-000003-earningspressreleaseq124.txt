@@ -1,0 +1,21 @@
+TABLE 1
+Three months ended March 31,
+2024	2023	% Change
+Revenue: Global	$	243.0	$	163.7	48	%
+Revenue: U.S.	$	199.8	$	130.6	53	%
+Revenue: International	$	43.2	$	33.1	30	%
+DAUq: Global	82.7	60.3	37	%
+DAUq: U.S.	41.5	28.6	45	%
+DAUq: International	41.2	31.7	30	%
+Logged-in DAUq: Global	39.6	31.1	27	%
+Logged-in DAUq: U.S.	19.3	15.2	27	%
+Logged-in DAUq: International	20.3	15.9	28	%
+Logged-out DAUq: Global	43.1	29.2	48	%
+Logged-out DAUq: U.S.	22.2	13.4	66	%
+Logged-out DAUq: International	20.9	15.8	32	%
+WAUq: Global	306.2	218.0	40	%
+WAUq: U.S.	151.3	99.2	53	%
+WAUq: International	154.9	118.8	30	%
+ARPU: Global	$	2.94	$	2.72	8	%
+ARPU: U.S.	$	4.77	$	4.62	3	%
+ARPU: International	$	1.10	$	1.00	10	%

@@ -1,0 +1,3 @@
+SENTENCE	Family daily active people (DAP) – DAP was 3.07 billion on average for June 2023, an increase of 7% year-over-year.
+SENTENCE	Facebook daily active users (DAUs) – DAUs were 2.06 billion on average for June 2023, an increase of 5% year-over-year.
+SENTENCE	Facebook monthly active users (MAUs) – MAUs were 3.03 billion as of June 30, 2023, an increase of 3% year-over-year.

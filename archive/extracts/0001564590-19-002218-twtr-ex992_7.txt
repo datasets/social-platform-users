@@ -1,0 +1,2 @@
+SENTENCE	Average monetizable daily active users (mDAU) were 126 million for Q4, compared to 115 million in the same period of the previous year and compared to 124 million in the previous quarter.
+SENTENCE	Average monthly active users (MAU) were 321 million for Q4, compared to 330 million in the same period of the previous year and compared to 326 million in the previous quarter.

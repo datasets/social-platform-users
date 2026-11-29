@@ -1,0 +1,13 @@
+TABLE 1
+Q2 2025	Q3 2025	Q4 2025	Q1 2026	Q2 2026	Q3 2026
+DAU (in millions) (1)	469	477	474	483	493	495
+DAU - YoY	9	%	8	%	5	%	5	%	5	%	4	%
+DAU by region (in millions)
+North America	98	98	94	92	92	92
+North America - YoY	(2)	%	(3)	%	(5)	%	(7)	%	(7)	%	(6)	%
+Europe	100	100	98	97	98	98
+Europe - YoY	3	%	1	%	(1)	%	(2)	%	(2)	%	(1)	%
+Rest of World	271	280	282	294	303	305
+Rest of World - YoY	15	%	15	%	11	%	12	%	12	%	9	%
+MAU (in millions)	932	943	946	956	971	977
+MAU - YoY	7	%	7	%	6	%	5	%	4	%	4	%

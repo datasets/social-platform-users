@@ -1,0 +1,12 @@
+TABLE 1
+Three Months Ended September 30,	% Change
+2019	2018
+Revenue - Global	$	280	$	190	47	%
+Revenue - United States	$	251	$	181	39	%
+Revenue - International	$	28	$	9	212	%
+MAUs - Global	322	251	28	%
+MAUs - United States	87	80	8	%
+MAUs - International	235	171	38	%
+ARPU - Global	$	0.90	$	0.79	14	%
+ARPU - United States	$	2.93	$	2.33	26	%
+ARPU - International	$	0.13	$	0.06	127	%

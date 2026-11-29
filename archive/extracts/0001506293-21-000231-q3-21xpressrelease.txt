@@ -1,0 +1,12 @@
+TABLE 1
+Three Months Ended September 30,	% Change
+2021	2020
+Revenue - Global	$	633	$	443	43	%
+Revenue - United States	$	498	$	374	33	%
+Revenue - International	$	135	$	69	96	%
+MAUs - Global	444	442	1	%
+MAUs - United States	89	98	(10)	%
+MAUs - International	356	343	4	%
+ARPU - Global	$	1.41	$	1.03	37	%
+ARPU - United States	$	5.55	$	3.85	44	%
+ARPU - International	$	0.38	$	0.21	81	%

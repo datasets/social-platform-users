@@ -1,0 +1,11 @@
+TABLE 1
+Q3 2021	Q4 2021	Q1 2022	Q2 2022	Q3 2022	Q4 2022
+DAU (in millions)	306	319	332	347	363	375
+DAU - YoY	23	%	20	%	18	%	18	%	19	%	17	%
+DAU by region (in millions)
+North America	96	97	98	99	100	100
+North America - YoY	7	%	6	%	5	%	4	%	4	%	3	%
+Europe	80	82	84	86	88	92
+Europe - YoY	11	%	11	%	10	%	10	%	11	%	12	%
+Rest of World	130	140	150	162	175	183
+Rest of World - YoY	49	%	41	%	36	%	35	%	34	%	31	%

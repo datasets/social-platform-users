@@ -1,0 +1,15 @@
+TABLE 1
+Three Months Ended June 30,	% Change
+2026	2025
+Revenue - Global	$	1,180	$	998	18	%
+Revenue - U.S. and Canada	$	880	$	745	18	%
+Revenue - Europe	$	213	$	191	12	%
+Revenue - Rest of World	$	87	$	63	38	%
+MAUs - Global	640	578	11	%
+MAUs - U.S. and Canada	106	102	4	%
+MAUs - Europe	157	146	8	%
+MAUs - Rest of World	377	329	15	%
+ARPU - Global	$	1.86	$	1.74	7	%
+ARPU - U.S. and Canada	$	8.30	$	7.29	14	%
+ARPU - Europe	$	1.35	$	1.30	4	%
+ARPU - Rest of World	$	0.23	$	0.19	21	%

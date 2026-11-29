@@ -1,0 +1,2 @@
+SENTENCE	Total average monthly active users (MAUs) were 320 million for Q4, up 9% year-over-year, compared to 320 million in the previous quarter.
+SENTENCE	Excluding SMS Fast Followers, MAUs were 305 million for Q4, up 6% year-over-year, compared to 307 million in the previous quarter.

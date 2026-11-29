@@ -1,0 +1,1 @@
+SENTENCE	Average Monthly Active Users (MAUs) were 288 million for the fourth quarter, an increase of 20% year-over-year, which reflects a loss of approximately 4 million net Monthly Active Users in the fourth quarter due to changes in third party integrations.

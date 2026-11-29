@@ -1,0 +1,2 @@
+SENTENCE	Daily active users (DAUs) – DAUs were 1.28 billion on average for March 2017 , an increase of 18% year-over-year.
+SENTENCE	Monthly active users (MAUs) – MAUs were 1.94 billion as of March 31, 2017 , an increase of 17% year-over-year.

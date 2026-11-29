@@ -1,0 +1,2 @@
+SENTENCE	Daily active users (DAUs) were 699 million on average for June 2013, an increase of 27% year-over-year.
+SENTENCE	Monthly active users (MAUs) were 1.15 billion as of June 30, 2013, an increase of 21% year-over-year.

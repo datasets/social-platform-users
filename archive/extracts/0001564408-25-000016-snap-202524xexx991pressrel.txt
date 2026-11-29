@@ -1,0 +1,11 @@
+TABLE 1
+Q3 2023	Q4 2023	Q1 2024	Q2 2024	Q3 2024	Q4 2024
+DAU (in millions) (1)	406	414	422	432	443	453
+DAU - YoY	12	%	10	%	10	%	9	%	9	%	9	%
+DAU by region (in millions)
+North America	101	100	100	100	100	100
+North America - YoY	1	%	—	%	(1)	%	—	%	—	%	(1)	%
+Europe	95	96	96	97	99	99
+Europe - YoY	7	%	4	%	4	%	3	%	4	%	4	%
+Rest of World	211	218	226	235	244	254
+Rest of World - YoY	21	%	19	%	19	%	16	%	16	%	17	%

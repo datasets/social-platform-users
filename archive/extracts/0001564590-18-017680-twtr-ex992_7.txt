@@ -1,0 +1,1 @@
+SENTENCE	Average monthly active users (MAU) were 335 million for Q2, compared to 326 million in the same period of the previous year and compared to 336 million in the previous quarter, reflecting impact from decisions we have made to not move to paid SMS carrier relationships, prioritizing the health of the platform, and, to a lesser extent, GDPR.

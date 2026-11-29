@@ -1,0 +1,3 @@
+SENTENCE	Facebook daily active users (DAUs) – DAUs were 1.93 billion on average for September 2021, an increase of 6% year-over-year.
+SENTENCE	Facebook monthly active users (MAUs) – MAUs were 2.91 billion as of September 30, 2021, an increase of 6% year-over-year.
+SENTENCE	Family daily active people (DAP) – DAP was 2.81 billion on average for September 2021, an increase of 11% year-over-year.

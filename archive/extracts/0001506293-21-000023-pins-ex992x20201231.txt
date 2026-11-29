@@ -1,0 +1,12 @@
+TABLE 1
+Three Months Ended December 31,	% Change	Year Ended December 31,	% Change
+2020	2019	2020	2019
+Revenue - Global	$	706	$	400	76	%	$	1,693	$	1,143	48	%
+Revenue - United States	$	582	$	350	67	%	$	1,425	$	1,026	39	%
+Revenue - International	$	123	$	50	145	%	$	268	$	117	129	%
+MAUs - Global	459	335	37	%	459	335	37	%
+MAUs - United States	98	88	11	%	98	88	11	%
+MAUs - International	361	247	46	%	361	247	46	%
+ARPU - Global	$	1.57	$	1.22	29	%	$	4.26	$	3.81	12	%
+ARPU - United States	$	5.94	$	4.00	49	%	$	15.34	$	12.07	27	%
+ARPU - International	$	0.35	$	0.21	67	%	$	0.88	$	0.54	62	%

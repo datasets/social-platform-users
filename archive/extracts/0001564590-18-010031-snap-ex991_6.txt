@@ -1,0 +1,2 @@
+SENTENCE	Daily Active Users (DAU) (1) grew from 166 million in Q1 2017 to 191 million in Q1 2018, an increase of 15% year-over-year.
+SENTENCE	DAUs increased 2% quarter-over-quarter, from 187 million in Q4 2017.

@@ -1,0 +1,23 @@
+TABLE 1
+Three months ended June 30,	Six months ended June 30,
+2025	2024	% Change	2025	2024	% Change
+Revenue: Global	$	499.6	$	281.2	78	%	$	892.0	$	524.1	70	%
+Revenue: U.S.	$	408.8	$	228.1	79	%	$	722.7	$	427.8	69	%
+Revenue: International	$	90.8	$	53.1	71	%	$	169.3	$	96.3	76	%
+Three months ended June 30,
+2025	2024	% Change
+DAUq: Global	110.4	91.2	21	%
+DAUq: U.S.	50.3	45.5	11	%
+DAUq: International	60.1	45.7	32	%
+Logged-in DAUq: Global	49.3	42.0	17	%
+Logged-in DAUq: U.S.	22.9	20.4	12	%
+Logged-in DAUq: International	26.4	21.6	22	%
+Logged-out DAUq: Global	61.1	49.2	24	%
+Logged-out DAUq: U.S.	27.4	25.1	9	%
+Logged-out DAUq: International	33.7	24.1	40	%
+WAUq: Global	416.4	342.3	22	%
+WAUq: U.S.	181.0	167.5	8	%
+WAUq: International	235.4	174.8	35	%
+ARPU: Global	$	4.53	$	3.08	47	%
+ARPU: U.S.	$	7.87	$	4.94	59	%
+ARPU: International	$	1.73	$	1.24	40	%

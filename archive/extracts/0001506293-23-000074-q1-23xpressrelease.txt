@@ -1,0 +1,15 @@
+TABLE 1
+Three Months Ended March 31,	% Change
+2023	2022
+Revenue - Global	$	603	$	575	5	%
+Revenue - U.S. and Canada	$	486	$	470	3	%
+Revenue - Europe	$	93	$	87	6	%
+Revenue - Rest of World	$	24	$	17	38	%
+MAUs - Global	463	433	7	%
+MAUs - U.S. and Canada	95	94	1	%
+MAUs - Europe	128	120	7	%
+MAUs - Rest of World	240	220	9	%
+ARPU - Global	$	1.32	$	1.33	(1)	%
+ARPU - U.S. and Canada	$	5.11	$	4.98	3	%
+ARPU - Europe	$	0.74	$	0.72	2	%
+ARPU - Rest of World	$	0.10	$	0.08	27	%

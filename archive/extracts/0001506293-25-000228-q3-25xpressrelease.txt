@@ -1,0 +1,15 @@
+TABLE 1
+Three Months Ended September 30,	% Change
+2025	2024
+Revenue - Global	$	1,049	$	898	17	%
+Revenue - U.S. and Canada	$	786	$	719	9	%
+Revenue - Europe	$	193	$	137	41	%
+Revenue - Rest of World	$	70	$	42	66	%
+MAUs - Global	600	537	12	%
+MAUs - U.S. and Canada	103	99	4	%
+MAUs - Europe	150	139	8	%
+MAUs - Rest of World	347	300	16	%
+ARPU - Global	$	1.78	$	1.70	5	%
+ARPU - U.S. and Canada	$	7.64	$	7.31	5	%
+ARPU - Europe	$	1.31	$	1.00	31	%
+ARPU - Rest of World	$	0.21	$	0.14	44	%

@@ -1,0 +1,342 @@
+{
+  "name": "social-platform-users",
+  "title": "Social Platform Users as Reported by Meta, Twitter, Snap, Pinterest and Reddit, Quarterly (SEC Filings)",
+  "description": "Quarterly user counts as each company reports them in its earnings releases filed with the SEC, one series per company measure under the company's own name: Meta's Family daily active people (DAP, Q4 2019 to Q3 2026, continuing) and Facebook daily and monthly active users (Q2 2012 to Q4 2023, when Meta stopped reporting them); Twitter's average monthly active users (Q4 2013 to Q1 2019) and monetizable daily active usage (mDAU, Q1 2017 to Q2 2022, before Twitter was taken private); Snap's Daily Active Users, global and by region (Q1 2016 to Q3 2026); Pinterest's monthly active users, global and by region (Q1 2018 to Q3 2026); and Reddit's daily and weekly active uniques (DAUq, WAUq), global, US and international (Q1 2023 to Q3 2026). The measures are defined differently and are never added up or ranked across companies. Each row gives the latest reported figure with the earliest figure found in the selected filings alongside, and cites the filing's accession number and URL. Definition changes, restatements and series ends are listed with their filings. Updated quarterly from SEC EDGAR.",
+  "version": "1.0.0",
+  "status": "monitored",
+  "homepage": "https://github.com/datasets/social-platform-users",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain factual user counts. Source: Meta Platforms, Inc., Twitter, Inc., Snap Inc., Pinterest, Inc. and Reddit, Inc., via SEC EDGAR. Short quotations provide provenance; this label does not assert that the companies' complete filings are public domain. Counts of users are facts, which US copyright does not protect, and the SEC says \"Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC's permission. Please consider appropriate citation to the SEC as the source.\"",
+      "path": "https://www.sec.gov/about/privacy-information"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Meta Platforms, Inc. (formerly Facebook, Inc.) filings on SEC EDGAR (CIK 0001326801): earnings releases (8-K exhibit 99.1) and 10-Ks",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801"
+    },
+    {
+      "title": "Twitter, Inc. filings on SEC EDGAR (CIK 0001418091): earnings releases and shareholder letters (8-K exhibits 99.1 and 99.2)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418091"
+    },
+    {
+      "title": "Snap Inc. filings on SEC EDGAR (CIK 0001564408): earnings releases (8-K exhibit 99.1)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001564408"
+    },
+    {
+      "title": "Pinterest, Inc. filings on SEC EDGAR (CIK 0001506293): earnings releases (8-K exhibits)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001506293"
+    },
+    {
+      "title": "Reddit, Inc. filings on SEC EDGAR (CIK 0001713445): earnings releases (8-K exhibit 99.1)",
+      "path": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001713445"
+    }
+  ],
+  "keywords": [
+    "social media",
+    "users",
+    "daily active users",
+    "monthly active users",
+    "meta",
+    "facebook",
+    "twitter",
+    "snapchat",
+    "pinterest",
+    "reddit",
+    "sec",
+    "edgar",
+    "company data"
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "name": "users",
+      "path": "data/social-platform-users.csv",
+      "title": "User counts by series and quarter",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per series and quarter: the figure (millions) in the most recent filing that reports it, with the earliest figure found in the selected filings and both filings.",
+      "schema": {
+        "fields": [
+          {
+            "name": "series_id",
+            "type": "string",
+            "description": "Series identifier; see series.csv for the company's own name and definition of the measure.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "meta, twitter, snap, pinterest or reddit."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Calendar quarter, e.g. 2026Q3 (all five companies' fiscal years are the calendar year)."
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "Last day of the quarter. How the count relates to the quarter (average over the quarter, average for its last month, or a count at its end) is in series.csv, column measured."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "The figure, in millions, from the most recent selected filing that reports this series and quarter."
+          },
+          {
+            "name": "value_as_reported",
+            "type": "string",
+            "description": "The figure as the filing states it, e.g. \"3.64 billion\" or \"495 million\"."
+          },
+          {
+            "name": "first_reported_value",
+            "type": "number",
+            "description": "The figure, in millions, in the earliest selected filing that reports this series and quarter (which may report it as a comparative)."
+          },
+          {
+            "name": "revised",
+            "type": "boolean",
+            "description": "True where value and first_reported_value differ by more than rounding."
+          },
+          {
+            "name": "reports",
+            "type": "integer",
+            "description": "Number of selected filings that report this series and quarter."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "SEC form of the filing that gives value (8-K: the earnings release is filed as an exhibit to an 8-K)."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number of the filing that gives value."
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "description": "URL on sec.gov of the document that gives value."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Filing date of that filing."
+          },
+          {
+            "name": "first_reported_accession",
+            "type": "string",
+            "description": "Accession number of the earliest selected filing that reports this series and quarter."
+          },
+          {
+            "name": "first_reported_url",
+            "type": "string",
+            "description": "URL of that document."
+          },
+          {
+            "name": "first_reported_filed",
+            "type": "date",
+            "description": "Filing date of that filing."
+          }
+        ],
+        "primaryKey": [
+          "series_id",
+          "period"
+        ]
+      }
+    },
+    {
+      "name": "series",
+      "path": "data/series.csv",
+      "title": "Series: each company's measure, definition and status",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per series: company, platform, the measure under its reported name, segment, definition, how it is measured, coverage and whether it is still reported.",
+      "schema": {
+        "fields": [
+          {
+            "name": "series_id",
+            "type": "string",
+            "description": "Series identifier.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company name."
+          },
+          {
+            "name": "platform",
+            "type": "string",
+            "description": "The app or apps the count covers."
+          },
+          {
+            "name": "metric_as_reported",
+            "type": "string",
+            "description": "The measure under the company's own name."
+          },
+          {
+            "name": "segment",
+            "type": "string",
+            "description": "Global, or the company's own geographic segment."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of value: millions."
+          },
+          {
+            "name": "precision",
+            "type": "string",
+            "description": "Precision of the figures as reported."
+          },
+          {
+            "name": "measured",
+            "type": "string",
+            "description": "How the count relates to the quarter."
+          },
+          {
+            "name": "frequency",
+            "type": "string",
+            "description": "quarterly."
+          },
+          {
+            "name": "first_period",
+            "type": "string",
+            "description": "First quarter in the series."
+          },
+          {
+            "name": "last_period",
+            "type": "string",
+            "description": "Last quarter in the series."
+          },
+          {
+            "name": "last_period_end",
+            "type": "date",
+            "description": "Last day of the last quarter."
+          },
+          {
+            "name": "last_value",
+            "type": "number",
+            "description": "Value for the last quarter, millions."
+          },
+          {
+            "name": "periods",
+            "type": "integer",
+            "description": "Number of quarters."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "continuing (still reported) or closed (no longer reported)."
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "The company's definition, quoted from its filings, and notes on what the series includes."
+          },
+          {
+            "name": "end_note",
+            "type": "string",
+            "description": "Why and when the series ends, or that it continues."
+          }
+        ],
+        "primaryKey": [
+          "series_id"
+        ]
+      }
+    },
+    {
+      "name": "all-reported",
+      "path": "data/all-reported.csv",
+      "title": "Audit file: every figure in every filing used",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Every user figure found in every selected filing, with the sentence or table row it comes from. The same quarter appears once for each filing that reports it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "series_id",
+            "type": "string",
+            "description": "Series identifier.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "meta, twitter, snap, pinterest or reddit."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Calendar quarter."
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "Last day of the quarter."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "The figure in millions."
+          },
+          {
+            "name": "value_as_reported",
+            "type": "string",
+            "description": "The figure as stated."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "SEC form."
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "filing_url",
+            "type": "string",
+            "description": "URL of the document."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Filing date."
+          },
+          {
+            "name": "evidence",
+            "type": "string",
+            "description": "The sentence or table row the figure comes from."
+          }
+        ],
+        "primaryKey": [
+          "series_id",
+          "period",
+          "accession"
+        ]
+      }
+    }
+  ]
+}

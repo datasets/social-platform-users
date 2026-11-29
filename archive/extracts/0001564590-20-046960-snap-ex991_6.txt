@@ -1,0 +1,11 @@
+TABLE 1
+Q2 2019	Q3 2019	Q4 2019	Q1 2020	Q2 2020	Q3 2020
+DAU (in millions)	203	210	218	229	238	249
+DAU - YoY	8	%	13	%	17	%	20	%	17	%	18	%
+DAU by region (in millions)
+North America	83	84	86	88	90	90
+North America - YoY	3	%	6	%	9	%	10	%	9	%	7	%
+Europe	64	65	67	70	71	72
+Europe - YoY	5	%	9	%	12	%	14	%	12	%	10	%
+Rest of World	56	61	64	71	77	87
+Rest of World - YoY	21	%	28	%	36	%	45	%	37	%	43	%
