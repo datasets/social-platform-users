@@ -184,6 +184,6 @@ writeFileSync(join(ARCHIVE, "sources.json"), JSON.stringify({
   user_agent: UA,
   submissions: Object.fromEntries(Object.entries(COMPANIES).map(([k, c]) => [k, `https://data.sec.gov/submissions/CIK${c.cik.padStart(10, "0")}.json`])),
   filings: new Set(manifest.map((m) => m.accession)).size,
-  documents: manifest.length,
+  documents: manifest.filter((m) => m.document).length,
   extracts: manifest.filter((m) => m.extract).length,
 }, null, 2) + "\n");
