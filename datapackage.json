@@ -1,7 +1,7 @@
 {
   "name": "social-platform-users",
-  "title": "Social Platform Users as Reported by Meta, Twitter, Snap, Pinterest and Reddit, Quarterly (SEC Filings)",
-  "description": "Quarterly user counts as each company reports them in its earnings releases filed with the SEC, one series per company measure under the company's own name: Meta's Family daily active people (DAP, Q4 2019 to Q3 2026, continuing) and Facebook daily and monthly active users (Q2 2012 to Q4 2023, when Meta stopped reporting them); Twitter's average monthly active users (Q4 2013 to Q1 2019) and monetizable daily active usage (mDAU, Q1 2017 to Q2 2022, before Twitter was taken private); Snap's Daily Active Users (global: Q1 2016 to Q3 2026; North America, Europe and Rest of World: Q1 2017 to Q3 2026); Pinterest's monthly active users (global: Q1 2018 to Q3 2026; United States and International: Q1 2018 to Q4 2021; U.S. and Canada, Europe and Rest of World: Q1 2021 to Q3 2026); and Reddit's daily and weekly active uniques (DAUq, WAUq), global, US and international (Q1 2023 to Q3 2026). The measures are defined differently and are never added up or ranked across companies. Each row gives the latest reported figure with the earliest figure found in the selected filings alongside, and cites the filing's accession number and URL. Definition changes, restatements and series ends are listed with their filings. Updated quarterly from SEC EDGAR.",
+  "title": "Social Platform User Counts from SEC Filings",
+  "description": "Company-reported user measures for Meta, Twitter, Snap, Pinterest and Reddit, with SEC filing references. Series keep their own definitions and end dates; daily people, monthly accounts and active uniques cannot be added or ranked across companies.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/social-platform-users",

@@ -1,3 +1,7 @@
+Company-reported user measures for Meta, Twitter, Snap, Pinterest and Reddit, with SEC filing references. Series keep their own definitions and end dates; daily people, monthly accounts and active uniques cannot be added or ranked across companies.
+
+## Coverage and sources
+
 User counts for five social platforms as each company reports them to the US Securities and Exchange Commission (SEC), quarter by quarter: Meta's Family daily active people (DAP) and Facebook's daily and monthly active users, Twitter's monthly active users and monetizable daily active usage (mDAU), Snap's Daily Active Users, Pinterest's monthly active users and Reddit's daily and weekly active uniques. Each series keeps the company's own name, definition, unit and end date. The companies count different things (people across a family of apps, logged-in accounts, ad-viewable accounts, logged-out visitors identified by device), so series are never added up or ranked across companies. Each row gives the latest reported figure with the earliest figure found in the selected filings alongside, and cites the filing's accession number and a link to the document on EDGAR.
 
 ## What stands out
