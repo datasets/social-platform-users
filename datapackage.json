@@ -1,7 +1,7 @@
 {
   "name": "social-platform-users",
-  "title": "Social Platform User Counts from SEC Filings",
-  "description": "Company-reported user measures for Meta, Twitter, Snap, Pinterest and Reddit, with SEC filing references. Series keep their own definitions and end dates; daily people, monthly accounts and active uniques cannot be added or ranked across companies.",
+  "title": "Social media users: Meta, Twitter, Snap, Pinterest and Reddit",
+  "description": "About 3.6 billion people use Facebook, Instagram, WhatsApp or Messenger every day, up from 2.3 billion at the end of 2019. User counts for Meta, Twitter, Snap, Pinterest and Reddit, quarter by quarter as each company reports them to the US Securities and Exchange Commission, each under its own definition.",
   "version": "1.0.0",
   "status": "monitored",
   "homepage": "https://github.com/datasets/social-platform-users",
@@ -335,6 +335,112 @@
           "series_id",
           "period",
           "accession"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "meta-daily-people",
+      "title": "3.6 billion people use one of Meta's apps every day, up from 2.3 billion in 2019",
+      "description": "Daily users in millions, as reported by Meta: people using any of Facebook, Instagram, WhatsApp or Messenger (from 2019), and Facebook alone (until Meta stopped reporting it at the end of 2023).",
+      "resources": [
+        "users"
+      ],
+      "specType": "plot",
+      "spec": {
+        "dateFields": [
+          "period_end"
+        ],
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            4000
+          ],
+          "tickFormat": ",d",
+          "label": "Daily users (millions)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "period_end",
+            "y": "value",
+            "filter": [
+              {
+                "field": "series_id",
+                "eq": "facebook-daily-active-users"
+              }
+            ],
+            "stroke": "#8b929d",
+            "sort": "period_end"
+          },
+          {
+            "type": "line",
+            "x": "period_end",
+            "y": "value",
+            "filter": [
+              {
+                "field": "series_id",
+                "eq": "meta-family-daily-active-people"
+              }
+            ],
+            "stroke": "#111827",
+            "sort": "period_end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "period_end": "2026-09-30",
+                "value": 3640,
+                "label": "Any Meta app: 3.6 billion"
+              }
+            ],
+            "x": "period_end",
+            "y": "value",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -10
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "period_end": "2019-12-31",
+                "value": 2260,
+                "label": "2019: 2.3 billion"
+              }
+            ],
+            "x": "period_end",
+            "y": "value",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -10
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "period_end": "2023-12-31",
+                "value": 2110,
+                "label": "Facebook alone: 2.1 billion (2023)"
+              }
+            ],
+            "x": "period_end",
+            "y": "value",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": 18
+          }
         ]
       }
     }

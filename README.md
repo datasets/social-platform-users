@@ -1,4 +1,4 @@
-Company-reported user measures for Meta, Twitter, Snap, Pinterest and Reddit, with SEC filing references. Series keep their own definitions and end dates; daily people, monthly accounts and active uniques cannot be added or ranked across companies.
+About 3.6 billion people use Facebook, Instagram, WhatsApp or Messenger every day, up from 2.3 billion at the end of 2019. User counts for Meta, Twitter, Snap, Pinterest and Reddit, quarter by quarter as each company reports them to the US Securities and Exchange Commission, each under its own definition.
 
 ## Coverage and sources
 
